@@ -1,7 +1,7 @@
 {
   "version": 1,
   "counters": {
-    "ADR": 1,
+    "ADR": 2,
     "DDR": 1
   },
   "records": {
@@ -15,6 +15,12 @@
       "sha256": "c0d5a45c1705ebce747f77d90cb766890eeb664560fdb80946b81b9b41de1785",
       "date": "2026-12-09",
       "approval": "Explicit user approval in session fa9e6d4e-47f6-4a22-a413-4838359bd636, grilling session on project guardrails, 2026-12-09",
+      "retirement": null
+    },
+    "ADR-0002": {
+      "sha256": "9193fe3c2d8ab328c2d10252eba469cd748c5c306adf37e36fe9c37f6eaad75b",
+      "date": "2026-12-16",
+      "approval": "Explicit user approval ('Apruebo el ADR') in the Claude Code architecture grilling session, 2026-12-16",
       "retirement": null
     }
   },
@@ -32,6 +38,13 @@
       "id": "DDR-0001",
       "sha256": "c0d5a45c1705ebce747f77d90cb766890eeb664560fdb80946b81b9b41de1785",
       "approval": "Explicit user approval in session fa9e6d4e-47f6-4a22-a413-4838359bd636, grilling session on project guardrails, 2026-12-09"
+    },
+    {
+      "operation": "accept",
+      "at": "2026-12-16T14:12:25.782Z",
+      "id": "ADR-0002",
+      "sha256": "9193fe3c2d8ab328c2d10252eba469cd748c5c306adf37e36fe9c37f6eaad75b",
+      "approval": "Explicit user approval ('Apruebo el ADR') in the Claude Code architecture grilling session, 2026-12-16"
     }
   ]
 }

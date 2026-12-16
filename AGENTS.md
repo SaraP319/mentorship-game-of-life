@@ -29,6 +29,7 @@ The documented MVP scope and its acceptance criteria are in
 - Use Canvas to render the grid; keep the automaton's rules out of the drawing layer.
 - Follow [DDR-0001](docs/decisions/ddr/DDR-0001-treat-cells-beyond-the-finite-board-as-dead.md): the board is finite and rectangular, positions beyond its edges are dead, and opposite edges do not wrap or connect.
 - Follow [ADR-0001](docs/decisions/adr/ADR-0001-use-typescript-vite-and-canvas-for-the-web-application.md) for the selected application architecture and simulation/rendering boundary.
+- Read [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) before adding, moving, or importing code in `src/`, and before splitting work into parallel branches: it defines the module boundaries and where each change belongs.
 - Preserve existing dependencies and conventions. Add tools or features only when the requirements justify it.
 
 ## Guardrails
