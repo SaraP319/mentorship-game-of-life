@@ -74,18 +74,14 @@ Creates the game and mounts each feature explicitly, so one file shows the whole
 
 ## Tests
 
-Tests use Vitest and sit next to the code, as in `board.test.ts`.
+Tests use Vitest and sit next to the code, as in `board.test.ts`. Tests of random behavior use controlled random input.
 
 - `simulation/` and `game/`: thorough coverage, including board edges and corners.
 - `features/`: behavior of the controls, with a simulated DOM.
 - Canvas drawing: automated state-to-render tests where the environment supports them, plus a browser check. There are no end-to-end browser tests for now.
-
-The [MVP acceptance criteria](mvp-acceptance-criteria.md) define what each change must verify.
 
 ## Decisions
 
 - [ADR-0001](decisions/adr/ADR-0001-use-typescript-vite-and-canvas-for-the-web-application.md): TypeScript, Vite, and Canvas, with the simulation independent of rendering.
 - [ADR-0002](decisions/adr/ADR-0002-organize-code-as-a-shared-core-with-isolated-features.md): this structure, a shared core with isolated features.
 - [DDR-0001](decisions/ddr/DDR-0001-treat-cells-beyond-the-finite-board-as-dead.md): finite board with a dead exterior.
-
-Product values that are still undecided are listed under [open product parameters](mvp-acceptance-criteria.md#open-product-parameters). Whether reset pauses the game is also open.
