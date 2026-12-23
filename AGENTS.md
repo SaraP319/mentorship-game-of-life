@@ -7,6 +7,7 @@ Write all code and documentation in English, including comments and commit messa
 ## What to read
 
 - [README.md](README.md): project context and game rules.
+- [CONTRIBUTING.md](CONTRIBUTING.md): development setup, before installing dependencies or running project commands.
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): read before adding, moving, or importing code in `src/`, and before splitting work into parallel branches.
 - [ADR index](docs/decisions/adr/index.md) and [DDR index](docs/decisions/ddr/index.md): read before implementing a change, then open the records relevant to it.
 

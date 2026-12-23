@@ -1,0 +1,9 @@
+# Prettier formats code and configuration only.
+*.md
+docs/
+.agents/
+apm_modules/
+pnpm-lock.yaml
+apm.lock.yaml
+dist/
+coverage/

@@ -2,7 +2,7 @@
 
 How the code is organized and where a change belongs. The reasons and the rejected alternatives live in the decision records linked at the end.
 
-> **Status:** target design. No application code exists yet, and the ESLint rules and CI described here still have to be set up.
+> **Status:** target design. The tooling and the ESLint import rules are set up, but `src/` holds only empty entry points and CI still has to be set up.
 
 ## Structure
 

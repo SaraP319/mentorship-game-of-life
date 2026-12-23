@@ -26,7 +26,8 @@ mechanical enforcement shared by all of them.
 Rules 1 and 3 are checked by git hooks committed in [`.githooks/`](../../../.githooks),
 invoking the scripts bundled in [`scripts/`](scripts):
 
-- `.githooks/pre-commit` runs [`check-no-draft-decisions.mjs`](scripts/check-no-draft-decisions.mjs).
+- `.githooks/pre-commit` runs [`check-no-draft-decisions.mjs`](scripts/check-no-draft-decisions.mjs),
+  then `pnpm typecheck`, `pnpm lint`, `pnpm format:check`, and `pnpm test`.
 - `.githooks/commit-msg` runs [`check-commit-message.mjs`](scripts/check-commit-message.mjs).
 
 Rule 2 (language) is a reasoning/response rule and has no mechanical check:
@@ -39,7 +40,7 @@ once:
 git config core.hooksPath .githooks
 ```
 
-This is documented in the README's development setup section. Both hooks can
+This is documented in the development setup section of `CONTRIBUTING.md`. Both hooks can
 be bypassed with `git commit --no-verify`; that is git's standard escape
 hatch and is not worked around here.
 

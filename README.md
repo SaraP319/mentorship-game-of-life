@@ -15,12 +15,6 @@ All cells change state at the same time, following these rules:
 
 The process repeats generation after generation. Although the rules are simple, the initial configurations can produce patterns that disappear, remain stable, or change over time.
 
-## Development setup
+## Contributing
 
-This repository enforces its guardrails (commit message rules, no unresolved decision-record drafts) through git hooks committed in `.githooks/`. Git does not read hooks from there by default, so after cloning, run once:
-
-```sh
-git config core.hooksPath .githooks
-```
-
-See the `project-guardrails` skill for details.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the development setup.

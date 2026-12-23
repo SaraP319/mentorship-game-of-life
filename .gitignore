@@ -11,3 +11,10 @@ Desktop.ini
 .vscode/
 .idea/
 *.iml
+
+# Node and build output
+node_modules/
+dist/
+coverage/
+*.local
+*.log

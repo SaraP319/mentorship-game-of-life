@@ -1,0 +1,7 @@
+# Supply-chain hardening, see https://pnpm.io/supply-chain-security
+# Only install versions published at least one day (1440 minutes) ago.
+minimumReleaseAge: 1440
+trustPolicy: no-downgrade
+blockExoticSubdeps: true
+strictDepBuilds: true
+allowBuilds: {}
